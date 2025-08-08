@@ -1,0 +1,25 @@
+{
+  "general": {
+    "verbose": false,
+    "timeout": 10,
+    "max_workers": 5,
+    "output_dir": "reports"
+  },
+  "http_desync": {
+    "default_timeout": 10,
+    "max_workers": 5,
+    "save_reports": true,
+    "report_format": "json"
+  },
+  "scanner": {
+    "default_timeout": 10,
+    "max_concurrent": 10,
+    "respect_robots": true,
+    "user_agent": "Pentest-Toolkit/1.0"
+  },
+  "server": {
+    "default_port": 8080,
+    "host": "localhost",
+    "debug": false
+  }
+}

@@ -1,0 +1,41 @@
+# Pentest Toolkit Requirements
+# Core dependencies for the penetration testing framework
+
+# HTTP and networking
+requests>=2.31.0
+urllib3>=2.0.0
+
+# Network analysis
+scapy>=2.5.0
+python-nmap>=0.7.1
+
+# Output formatting
+colorama>=0.4.6
+
+# Web scraping and parsing
+beautifulsoup4>=4.12.0
+dnspython>=2.4.0
+
+# WHOIS lookups
+python-whois>=0.8.0
+
+# SSL/TLS support
+cryptography>=41.0.0
+pyOpenSSL>=21.0.0
+
+# Argument parsing (built-in, but listed for clarity)
+# argparse - built-in
+# threading - built-in
+# socket - built-in
+# ssl - built-in
+# json - built-in
+# time - built-in
+# random - built-in
+# string - built-in
+# base64 - built-in
+# hashlib - built-in
+# hmac - built-in
+# re - built-in
+# subprocess - built-in
+# pathlib - built-in
+# concurrent.futures - built-in
